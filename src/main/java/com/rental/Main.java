@@ -9,6 +9,7 @@ import com.rental.ui.ConsoleUI;
  */
 public class Main {
     public static void main(String[] args) {
+        System.out.println("=== Система аренды жилья ===");
         RentalService service = new RentalService();
         ConsoleUI ui = new ConsoleUI(service);
         ui.run();
