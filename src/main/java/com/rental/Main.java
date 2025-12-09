@@ -11,6 +11,7 @@ public class Main {
     public static void main(String[] args) {
         RentalService service = new RentalService();
         ConsoleUI ui = new ConsoleUI(service);
+        System.out.println("Добро пожаловать в систему аренды жилья!");
         ui.run();
     }
 }
