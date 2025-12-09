@@ -1,0 +1,17 @@
+package com.rental;
+
+import com.rental.service.RentalService;
+import com.rental.ui.ConsoleUI;
+
+/**
+ * Главный класс приложения
+ * Точка входа в систему аренды жилья
+ */
+public class Main {
+    public static void main(String[] args) {
+        RentalService service = new RentalService();
+        ConsoleUI ui = new ConsoleUI(service);
+        ui.run();
+    }
+}
+
